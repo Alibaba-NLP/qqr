@@ -21,6 +21,7 @@
 `qqr` 是一个轻量级、非侵入式的 [`slime`](https://github.com/THUDM/slime) 扩展库。集成了 [Model Context Protocol (MCP)](https://github.com/modelcontextprotocol)，通过 **ArenaRL** 算法实现开放域智能体的进化。
 
 ## 📰 新闻
+- **[2026.12.18]** 🎉 我们的两篇论文 [**ARISE-RL**](https://openreview.net/forum?id=NGw5SOukHy) 和 [**SecRespond**](https://openreview.net/forum?id=T4jYIaxIcJ) 均被 **ICLR 2027** 录用！
 - **[2026.10.12]** 🔥 我们发布了 [**RTI**](https://arxiv.org/abs/2610.13438)（Rollout-Time Intervention），通过在失败轨迹中利用奖励侧证据进行干预校正，使智能体强化学习能够超越策略原有的能力边界，稳定地从超越自身探索能力的成功轨迹中学习。
 - **[2026.08.28]** 🔥 我们发布了 [**ARISE-RL**](https://arxiv.org/abs/2609.01058)（Agentic Rubric-Grounded Iterative Self-Evolution with RL），一个面向开放式智能体的全流程自进化 RL 框架，开源了[出题者/做题者训练代码](qqr/examples/)与专家校准 rubric 基准 [**ECR-Bench**](data/)（ECR-DeepResearch + ECR-Travel）。
 - **[2026.07.30]** 🔥 我们发布了 [**SecRespond**](https://arxiv.org/abs/2607.26791)，一个面向真实世界入侵后事件响应的智能体评测基准，并开源了[数据与评测脚本](data/secrespond/)。

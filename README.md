@@ -21,6 +21,7 @@
 `qqr` (a.k.a. hilichurl) is a lightweight, non-intrusive extension for [`slime`](https://github.com/THUDM/slime). It seamlessly integrates the [Model Context Protocol (MCP)](https://github.com/modelcontextprotocol) standard to enable the evolution of open-ended agents via [**ArenaRL**](https://arxiv.org/abs/2601.06487).
 
 ## 📰 News
+- **[2026.12.18]** 🎉 Our papers [**ARISE-RL**](https://openreview.net/forum?id=NGw5SOukHy) and [**SecRespond**](https://openreview.net/forum?id=T4jYIaxIcJ) have both been accepted to **ICLR 2027**!
 - **[2026.10.12]** 🔥 We release [**RTI**](https://arxiv.org/abs/2610.13438) (Rollout-Time Intervention), which leverages reward-side evidence to intervene on and correct failed trajectories, enabling agentic RL to surpass the policy's original capability boundary and stably learn from successful trajectories beyond its own exploration capacity.
 - **[2026.08.28]** 🔥 We release [**ARISE-RL**](https://arxiv.org/abs/2609.01058) (Agentic Rubric-Grounded Iterative Self-Evolution with RL), a full-cycle self-evolution RL framework for open-ended agents, together with the [Generator/Solver training code](qqr/examples/) and the expert-calibrated rubric benchmark suite [**ECR-Bench**](data/) (ECR-DeepResearch + ECR-Travel).
 - **[2026.07.30]** 🔥 We release [**SecRespond**](https://arxiv.org/abs/2607.26791), a benchmark for real-world post-compromise incident response, together with its [dataset and evaluation scripts](data/secrespond/).
