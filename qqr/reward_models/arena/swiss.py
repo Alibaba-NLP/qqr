@@ -73,10 +73,10 @@ class SwissSystemGroupRewardModel(GroupRewardModel):
         return num_rounds
 
     def create_pairings(self, players: list[Player]) -> tuple[list, int | None]:
-        random.shuffle(players)
-        players_sorted = sorted(players, key=lambda p: p.points, reverse=True)
-
-        unpaired = players_sorted[:]
+        # Scoring and Buchholz look up players by ID in the original list.
+        unpaired = players[:]
+        random.shuffle(unpaired)
+        unpaired.sort(key=lambda p: p.points, reverse=True)
         pairings = []
         bye_player_idx = None
 
