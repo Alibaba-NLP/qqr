@@ -17,6 +17,8 @@ class AnchorBasedRankingGroupRewardModel(GroupRewardModel):
 
     async def compute(self, predictions: list[list[dict]], query: str) -> list[float]:
         group_size = len(predictions)
+        if group_size < 2:
+            return [0.0] * group_size
 
         pivot_idx = 0
         pivot_prediction = predictions[pivot_idx]
