@@ -27,6 +27,8 @@ class SwissSystemGroupRewardModel(GroupRewardModel):
 
     async def compute(self, predictions: list[list[dict]], query: str) -> list[float]:
         group_size = len(predictions)
+        if group_size < 2:
+            return [0.0] * group_size
 
         num_rounds = self.get_num_rounds(group_size)
         players = [Player(idx=i) for i in range(group_size)]
